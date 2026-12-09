@@ -1,3 +1,4 @@
+<!-- Modified by Nazarii Moshenskyi (2026) for Codex. -->
 # Subagent Recommendations
 
 Subagents are specialized Codex agents with separate context windows

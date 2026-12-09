@@ -1,5 +1,7 @@
 # Codex Automation Recommender
 
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 A Codex skill that analyzes your codebase and recommends tailored automations to improve your AI-assisted development workflow.
 
 Instead of manually figuring out which skills, hooks, subagents, plugins, or MCP servers your project needs, let Codex identify the most valuable automation opportunities based on your existing codebase, technology stack, and development practices.
@@ -27,13 +29,31 @@ The skill analyzes your project and provides actionable recommendations across f
 
 ## Installation
 
-Copy the `codex-automation-recommender` skill directory into one of the following locations:
+### Using Skills CLI (recommended)
+
+Install the skill using the [Skills CLI](https://github.com/vercel-labs/skills).
+
+**Global installation** — available across all your projects:
+
+```bash
+npx skills add moshenskyi/codex-automation-recommender -a codex -g
+```
+
+**Project-level installation** — available only in the current project:
+
+```bash
+npx skills add moshenskyi/codex-automation-recommender -a codex
+```
+
+### Manual installation
+
+Clone or download this repository and copy the `skills/codex-automation-recommender` directory, including its `SKILL.md` and `references/` files, into one of the following locations:
 
 **Project-level installation:**
 
 `.agents/skills/codex-automation-recommender/`
 
-**Personal installation:**
+**Global installation:**
 
 `~/.agents/skills/codex-automation-recommender/`
 
@@ -81,4 +101,8 @@ Inspired by Anthropic's [Claude Automation Recommender](https://github.com/anthr
 - [Codex documentation](https://developers.openai.com/codex/)
 - [Agent Skills](https://agentskills.io/)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
 

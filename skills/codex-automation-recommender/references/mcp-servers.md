@@ -1,3 +1,4 @@
+<!-- Modified by Nazarii Moshenskyi (2026) for Codex. -->
 # MCP Server Recommendations
 
 MCP (Model Context Protocol) servers extend Codex capabilities by connecting to external tools and services.

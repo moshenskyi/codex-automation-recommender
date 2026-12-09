@@ -1,3 +1,4 @@
+<!-- Modified by Nazarii Moshenskyi (2026) for Codex. -->
 # Plugin Recommendations
 
 Plugins are installable packages of skills, MCP servers, and optional lifecycle hooks that extend Codex capabilities and provide reusable workflows.

@@ -1,3 +1,4 @@
+<!-- Modified by Nazarii Moshenskyi (2026) for Codex. -->
 # Hooks Recommendations
 
 Hooks run commands in response to Codex lifecycle events. They are useful for deterministic validation, enforcement, and repetitive automation.

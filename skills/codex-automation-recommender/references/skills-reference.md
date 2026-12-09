@@ -1,3 +1,4 @@
+<!-- Modified by Nazarii Moshenskyi (2026) for Codex. -->
 # Skills Recommendations
 
 Skills are reusable packages of instructions, workflows, reference materials, and scripts that extend Codex's capabilities.
