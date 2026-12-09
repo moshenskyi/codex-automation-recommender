@@ -1,10 +1,9 @@
-<!-- Modified by Nazarii Moshenskyi (2026) for Codex. -->
 ---
 name: codex-automation-recommender
 description: Analyze a codebase and recommend Codex automations, including hooks, subagents, skills, plugins, and MCP servers. Use when the user asks for automation recommendations, wants to optimize their Codex setup, improve agent workflows, set up Codex for a project, or discover which Codex extensibility features would benefit their codebase.
 ---
 
-# Codex Automation Recommender
+# Codex Automation Recommender (Modified for Codex)
 
 Analyze codebase patterns to recommend tailored Codex automations across its extensibility options.
 
